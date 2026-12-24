@@ -1,0 +1,30 @@
+
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Linear Search</title>
+</head>
+<body>
+
+    <h2>Linear Search</h2>
+
+    <script>
+        let a = [10, 20, 30, 40, 50];
+        let key = Number(prompt("Enter the element to search:"));
+        let found = false;
+
+        for (let i = 0; i < a.length; i++) {
+            if (a[i] == key) {
+                document.write("Element found at position " + (i + 1));
+                found = true;
+                break;
+            }
+        }
+
+        if (found == false) {
+            document.write("Element not found");
+        }
+    </script>
+
+</body>
+</html>
